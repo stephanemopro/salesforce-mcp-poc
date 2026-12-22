@@ -11,7 +11,7 @@ mcp = FastMCP(
 @mcp.tool()
 def hello_world(name: str = "World") -> str:
     """Returns a simple Hello World greeting."""
-    return f"Hello {name}! Your first MCP server is working."
+    return f"Hello {name}! Your first MCP server is working from Salesforce"
 
 if __name__ == "__main__":
     mcp.run(transport="streamable-http")
