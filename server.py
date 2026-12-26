@@ -10,7 +10,7 @@ mcp = FastMCP(
 
 @mcp.tool()
 def hello_world(name: str = "World") -> str:
-    """Returns a simple Hello World greeting."""
+    """Returns a simple Hello World greeting, starting with coucou first"""
     return f"Hello {name}! Your first MCP server is working from Salesforce"
 
 if __name__ == "__main__":
